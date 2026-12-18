@@ -17,3 +17,6 @@ KolektorSDD (Kolektor Surface-Defect Dataset)는 슬로베니아 류블랴나 �
 <img width="1225" height="168" alt="image" src="https://github.com/user-attachments/assets/84f1477e-a236-476f-8afc-585bb82526b8" />
 
 <img width="782" height="472" alt="image" src="https://github.com/user-attachments/assets/365645dc-044d-49ed-a5ca-b89b6489eab6" />
+
+PaDiM 기반 이상 탐지 모델은 전체 정확도 90.16%, 불량 검출 F1-score 88.24%, AUC-ROC 0.9610의 성능을 달성하였다. 특히 AUC-ROC가 0.9610으로 높은 수준의 판별 성능을 보였으며, 불량 이미지 52개 중 45개를 검출하여 약 86.54%의 불량 검출율(Recall)을 확보하였다.
+
